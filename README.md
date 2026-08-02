@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:2563eb,100:38bdf8&text=Hi,%20I'm%20YOUR%20NAME&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20JavaScript%20Developer&descAlignY=58"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:2563eb,100:38bdf8&text=Hi,%20I'm%20ISRAN%20KHAN&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20JavaScript%20Developer&descAlignY=58"/>
 
 <p align="center">
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full+Stack+JavaScript+Developer;MERN+Stack+Developer;Next.js+Developer;Building+Modern+Web+Applications;Always+Learning+New+Things..." />
@@ -132,19 +132,18 @@
 <img src="https://skillicons.dev/icons?i=github"/>
 </a>
 
-<!-- পরে LinkedIn যোগ করবেন -->
-<!--
-<a href="https://linkedin.com/in/yourusername">
+
+
+<a href="https://linkedin.com/in/isran-khan">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
--->
 
-<!-- পরে Portfolio যোগ করবেন -->
-<!--
-<a href="https://yourportfolio.vercel.app">
-<img src="https://skillicons.dev/icons?i=vercel"/>
-</a>
--->
+
+
+<!-- <a href="https://portfolio.vercel.ap"> -->
+<!-- <img src="https://skillicons.dev/icons?i=vercel"/> -->
+<!-- </a> -->
+
 
 </p>
 
