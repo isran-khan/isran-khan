@@ -140,9 +140,9 @@
 
 
 
-<!-- <a href="https://portfolio.vercel.ap"> -->
-<!-- <img src="https://skillicons.dev/icons?i=vercel"/> -->
-<!-- </a> -->
+ <a href="https://isran-khan.vercel.app/"> 
+ <img src="https://skillicons.dev/icons?i=vercel"/> 
+</a> 
 
 
 </p>
