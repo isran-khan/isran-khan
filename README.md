@@ -1,153 +1,174 @@
 <!-- ========================= HEADER ========================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0f172a,50:2563eb,100:38bdf8&text=Hi%20There,%20I'm%20Isran%20Khan&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20JavaScript%20Developer%20|%20MERN%20&%20Next.js&descAlignY=55&descSize=18"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&height=200&color=0:0f172a,50:2563eb,100:38bdf8&text=Isran%20Khan&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=45&desc=Full%20Stack%20JavaScript%20Developer&descAlignY=68&descSize=18"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full+Stack+JavaScript+Developer;MERN+Stack+Developer;Next.js+%7C+Express+%7C+MongoDB;Building+Modern+Web+Applications;Always+Learning+New+Things..." />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=2800&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=MERN+Stack+Developer;Next.js+%7C+Express+%7C+MongoDB;Turning+Ideas+Into+Web+Apps" />
 
-<br/>
-
-<a href="https://github.com/badsha-11">
-  <img src="https://img.shields.io/github/followers/badsha-11?label=Followers&logo=github&style=for-the-badge&color=2563eb&labelColor=0f172a"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=badsha-11&style=for-the-badge&color=2563eb&labelColor=0f172a"/>
-<a href="https://isran-khan.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-38bdf8?style=for-the-badge&logo=vercel&labelColor=0f172a"/>
-</a>
+<p>
+<img src="https://img.shields.io/badge/Followers-badsha--11-2563eb?style=flat-square&logo=github&logoColor=white&labelColor=0f172a"/>
+<img src="https://komarev.com/ghpvc/?username=badsha-11&style=flat-square&color=2563eb&labelColor=0f172a"/>
+<img src="https://img.shields.io/badge/Portfolio-Live-38bdf8?style=flat-square&logo=vercel&logoColor=white&labelColor=0f172a"/>
+</p>
 
 </div>
 
 <br/>
 
-<!-- ========================= ABOUT ========================= -->
-## 💫 About Me
+<!-- ========================= ABOUT (2 COLUMN) ========================= -->
+<table>
+<tr>
+<td width="60%" valign="top">
 
-<img align="right" width="340" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
+### 👋 About Me
 
-```yaml
-name: Isran Khan
-role: Full Stack JavaScript Developer
-stack: MERN + Next.js (App Router)
-focus:
-  - Building scalable full-stack web apps
-  - Clean architecture & performance
-  - Learning advanced backend design
-goal: Build high-quality SaaS products
-fun_fact: "Coffee + Code = ❤️"
-```
+I'm a **Full Stack JavaScript Developer** focused on the **MERN stack** and **Next.js (App Router)**. I build complete, production-style web applications — from database schema to polished UI.
 
-- 🔭 Currently building full-stack projects with **Next.js, Express.js, MongoDB & Tailwind CSS**
-- 🌱 Leveling up backend architecture and system design
-- 🎯 Long-term goal: ship polished, production-ready SaaS products
-- 💬 Ask me about: React, Next.js, Node/Express, MongoDB, REST APIs
-- 📫 Reach me: see the **Connect** section below
+- 🔭 Currently building projects with **Next.js, Express.js, MongoDB & Tailwind CSS**
+- 🌱 Sharpening backend architecture & system design skills
+- 🎯 Long-term goal: ship high-quality SaaS products
+- ⚡ I care about clean code, performance, and best practices
+- ☕ Coffee + Code = productivity
 
-<br clear="right"/>
+</td>
+<td width="40%" valign="top" align="center">
+
+<img width="260" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
 <!-- ========================= TECH STACK ========================= -->
-## 🛠 Tech Stack
+### 🛠 Tech Stack
 
-**Frontend**
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind"/>
-</p>
-
-**Backend**
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express"/>
-</p>
-
-**Database**
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,firebase,postgres"/>
-</p>
-
-**Tools & Platforms**
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,bash,vercel,figma"/>
-</p>
+<table>
+<tr>
+<td valign="top" width="25%"><b>Frontend</b></td>
+<td>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white"/>
+<img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+</td>
+</tr>
+<tr>
+<td valign="top"><b>Backend</b></td>
+<td>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white"/>
+</td>
+</tr>
+<tr>
+<td valign="top"><b>Database</b></td>
+<td>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+</td>
+</tr>
+<tr>
+<td valign="top"><b>Tools</b></td>
+<td>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
+</td>
+</tr>
+</table>
 
 ---
 
 <!-- ========================= GITHUB STATS ========================= -->
-## 📊 GitHub Analytics
+### 📊 GitHub Analytics
 
 <p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=badsha-11&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=badsha-11&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=badsha-11&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=badsha-11&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=badsha-11&theme=tokyonight&hide_border=true"/>
 </p>
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=badsha-11&theme=tokyo-night&hide_border=true"/>
-</p>
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=badsha-11&theme=tokyonight&no-frame=true&row=1&column=7"/>
-</p>
-
-<details>
-<summary>🐍 Contribution Snake (click to view)</summary>
-<br/>
-<p align="center">
-<img src="https://raw.githubusercontent.com/badsha-11/badsha-11/output/github-contribution-grid-snake-dark.svg"/>
-</p>
-<em>Note: requires the <code>platane/snk</code> GitHub Action set up on this repo to generate.</em>
-</details>
-
 ---
 
 <!-- ========================= PROJECTS ========================= -->
-## 🚀 Featured Projects
+### 🚀 Featured Projects
 
-<p align="center">
-<a href="https://github.com/badsha-11" target="_blank">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=badsha-11&repo=REPO_NAME_1&theme=tokyonight&hide_border=true"/>
-</a>
-<a href="https://github.com/badsha-11" target="_blank">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=badsha-11&repo=REPO_NAME_2&theme=tokyonight&hide_border=true"/>
-</a>
-</p>
+<table>
+<tr>
+<td width="50%">
 
-| # | Project | Tech Stack | Highlights |
-|---|---------|------------|------------|
-| 🛒 | E-Commerce Platform | MERN Stack | Cart, checkout, admin dashboard |
-| 💬 | Real-Time Chat App | Socket.io + MERN | Live messaging, rooms, presence |
-| 🎬 | Movie App | Next.js | Search, favorites, API integration |
-| 📋 | Task Management | React + Node | Kanban board, CRUD, auth |
-| 📊 | Admin Dashboard | MERN | Analytics, charts, role-based access |
+**🛒 E-Commerce Platform**
+MERN Stack — cart, checkout, admin dashboard
 
-> 💡 Replace `REPO_NAME_1` / `REPO_NAME_2` above with your actual repo names to auto-generate live pinned-repo cards.
+</td>
+<td width="50%">
+
+**💬 Real-Time Chat App**
+Socket.io + MERN — live messaging, rooms, presence
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+**🎬 Movie App**
+Next.js — search, favorites, API integration
+
+</td>
+<td width="50%">
+
+**📋 Task Management**
+React + Node — Kanban board, CRUD, auth
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+**📊 Admin Dashboard**
+MERN — analytics, charts, role-based access
+
+</td>
+<td width="50%" align="center">
+
+<a href="https://github.com/badsha-11?tab=repositories">See all repos →</a>
+
+</td>
+</tr>
+</table>
 
 ---
 
 <!-- ========================= CONNECT ========================= -->
-## 🌐 Connect With Me
+### 🌐 Connect With Me
 
 <p align="center">
 <a href="https://github.com/badsha-11">
-<img src="https://skillicons.dev/icons?i=github"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://linkedin.com/in/isran-khan">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://isran-khan.vercel.app/">
-<img src="https://skillicons.dev/icons?i=vercel"/>
+<img src="https://img.shields.io/badge/Portfolio-38bdf8?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 </p>
 
----
-
 <div align="center">
 
-### ⭐ Thanks for visiting my profile — feel free to explore my repos!
-### 💙 Happy Coding!
+⭐ **Thanks for visiting — feel free to explore my repos!**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:0f172a,50:2563eb,100:38bdf8"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&section=footer&height=100&color=0:0f172a,50:2563eb,100:38bdf8"/>
 
 </div>
