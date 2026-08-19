@@ -101,7 +101,7 @@ const isranKhan = {
 <img src="https://github-profile-trophy.vercel.app/?username=badsha-11&theme=tokyonight&no-frame=true&row=1&column=7"/>
 </p>
 
- <!-- ========================= HEADER ========================= -->
+> <!-- ========================= HEADER ========================= -->
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0f172a,50:2563eb,100:38bdf8&text=Hi%20There,%20I'm%20Isran%20Khan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Full%20Stack%20JavaScript%20Developer&descAlignY=52&descSize=20"/>
@@ -324,9 +324,8 @@ Analytics, charts, and role-based access control.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=150&color=0:0f172a,50:2563eb,100:38bdf8&animation=fadeIn"/>
 
-</div>
-
-</details>>
+</div>ি
+</details>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
