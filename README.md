@@ -199,7 +199,7 @@ Analytics, charts, and role-based access control.
 <a href="https://linkedin.com/in/isran-khan">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="https://isran-khan.vercel.app/">
+<a href="https://me-blush-five.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-38bdf8?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
