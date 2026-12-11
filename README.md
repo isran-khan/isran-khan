@@ -1,216 +1,273 @@
-<!-- ========================= HEADER ========================= -->
-<div align="center">
+&#x20;\<!-- ==================== ANIMATED HEADER ==================== -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0f172a,50:2563eb,100:38bdf8&text=Hi%20There,%20I'm%20Isran%20Khan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Full%20Stack%20JavaScript%20Developer&descAlignY=52&descSize=20"/>
+\<div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=MERN+Stack+Developer;Next.js+%7C+Express+%7C+MongoDB;Building+Modern+Web+Applications;Always+Learning+New+Things..." />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=250&color=0:09090f,35:4c1d95,70:7c3aed,100\:a78bfa&text=IS](https://capsule-render.vercel.app/api?type=waving\&height=250\&color=0:09090f,35:4c1d95,70:7c3aed,100\:a78bfa\&text=IS) RAN%20KHAN&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=Full%20Stack%20Software%20Developer&descAlignY=58&descSize=19"/>
 
-<br/>
+\<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=750&lines=Full+Stack+Software+Developer;Next.js+%7C+React.js+%7C+TypeScript;Node.js+%7C+Express.js+%7C+Backend+Engineering;PostgreSQL+%7C+MongoDB+%7C+Redis;Building+Scalable+Web+Applications](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&weight=600\&size=21\&duration=2800\&pause=900\&color=A78BFA\&center=true\&vCenter=true\&width=750\&lines=Full+Stack+Software+Developer;Next.js+%7C+React.js+%7C+TypeScript;Node.js+%7C+Express.js+%7C+Backend+Engineering;PostgreSQL+%7C+MongoDB+%7C+Redis;Building+Scalable+Web+Applications)" />
 
-<img src="https://img.shields.io/github/followers/badsha-11?label=Followers&logo=github&style=for-the-badge&color=2563eb&labelColor=0f172a"/>
-<img src="https://komarev.com/ghpvc/?username=badsha-11&style=for-the-badge&color=2563eb&labelColor=0f172a"/>
-<img src="https://img.shields.io/badge/Portfolio-Visit-38bdf8?style=for-the-badge&logo=vercel&labelColor=0f172a"/>
+\<br/>
 
-<br/><br/>
+\<img src="[https://img.shields.io/github/followers/badsha-11?style=for-the-badge&logo=github&label=Followers&color=7c3aed&labelColor=09090f](https://img.shields.io/github/followers/badsha-11?style=for-the-badge\&logo=github\&label=Followers\&color=7c3aed\&labelColor=09090f)"/>
+\<img src="[https://komarev.com/ghpvc/?username=badsha-11&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=badsha-11\&style=for-the-badge\&color=7c3aed\&label=PROFILE+VIEWS)"/>
 
-<!-- terminal-style animated line -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=16&duration=3500&pause=800&color=64748B&center=true&vCenter=true&width=600&lines=%24+whoami+%3E+full-stack-developer;%24+status+%3E+available-for-opportunities;%24+coffee+--refill+%26%26+code+--continue" />
+\<br/>\<br/>
 
-</div>
+\<a href="[https://github.com/badsha-11](https://github.com/badsha-11)">
+\<img src="[https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge\&logo=github)"/>
+\</a>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+\<a href="[https://me-blush-five.vercel.app/](https://me-blush-five.vercel.app/)">
+\<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Website-7c3aed?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit_My_Website-7c3aed?style=for-the-badge\&logo=vercel\&logoColor=white)"/>
+\</a>
 
-<!-- ========================= ABOUT (2 COLUMN) ========================= -->
-## 👋 About Me
+\</div>
 
-<table>
-<tr>
-<td width="58%" valign="top">
+\<br/>
 
-I'm a **Full Stack JavaScript Developer** focused on the **MERN stack** and **Next.js (App Router)**. I build complete, production-style web applications — from database schema to polished UI — and I care about clean architecture as much as clean design.
+\<!-- ==================== ABOUT ME ==================== -->
+
+## 👨‍💻 About Me
+
+\<img align="right" width="300" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)"/>
+
+Hi, I'm **Isran Khan**, a passionate Full Stack Software Developer from Bangladesh.
+
+I enjoy designing and developing modern, responsive, scalable web applications with a strong focus on frontend experience and backend architecture.
+
+- 🔭 Exploring advanced **Next.js & Full Stack Architecture**
+- ⚛️ Building modern applications with **React & Next.js**
+- 💻 Developing scalable backends with **Node.js & Express.js**
+- 🗄️ Working with **PostgreSQL, MongoDB & Redis**
+- 🎨 Creating beautiful interfaces with **Tailwind CSS & HeroUI**
+- 🌱 Continuously improving my software engineering skills
+- 🎯 Goal: Build impactful SaaS products and scalable applications
+
+\<br clear="right"/>
+
+### 💡 Developer Mindset
 
 ```javascript
 const isranKhan = {
-  role: "Full Stack JavaScript Developer",
-  stack: ["Next.js", "Express.js", "MongoDB", "Tailwind CSS"],
-  currentlyLearning: "Advanced Backend Architecture",
-  goal: "Build high-quality SaaS products",
-  funFact: "Coffee + Code = ❤️",
+  name: "Isran Khan",
+  role: "Full Stack Software Developer",
+  location: "Bangladesh",
+
+  frontend: [
+    "Next.js",
+    "React.js",
+    "TypeScript",
+    "Tailwind CSS",
+    "HeroUI",
+    "Framer Motion"
+  ],
+
+  backend: [
+    "Node.js",
+    "Express.js",
+    "REST APIs"
+  ],
+
+  database: [
+    "PostgreSQL",
+    "MongoDB",
+    "Redis"
+  ],
+
+  focus: [
+    "Scalable Architecture",
+    "Backend Engineering",
+    "Performance",
+    "Clean Code"
+  ],
+
+  mindset: "Learn, Build, Improve, Repeat"
 };
 ```
 
-- 🔭 Currently building projects with **Next.js, Express.js, MongoDB & Tailwind CSS**
-- 🌱 Sharpening backend architecture & system design skills
-- 🎯 Long-term goal: ship high-quality SaaS products
-- ⚡ I care about clean code, performance, and best practices
-- 💬 Ask me about: React, Next.js, Node/Express, MongoDB, REST APIs
+\<br/>
 
-</td>
-<td width="42%" valign="top" align="center">
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&height=2&color=0:7c3aed,100\:a78bfa](https://capsule-render.vercel.app/api?type=rect\&height=2\&color=0:7c3aed,100\:a78bfa)"/>
 
-<img width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+\<!-- ==================== TECH STACK ==================== -->
 
-<br/>
+## ⚡ Technologies & Tools
 
-<img width="320" src="https://media.giphy.com/media/kH1DBFvI8VxLC/giphy.gif"/>
+\<div align="center">
 
-</td>
-</tr>
-</table>
+### Frontend Development
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+\<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux\&theme=dark)"/>
 
-<!-- ========================= TECH STACK ========================= -->
-## 🛠 Tech Stack
+\<br/>\<br/>
 
-<div align="center">
+### UI & Animation
 
-**Frontend**
-<br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind&theme=dark"/>
+\<img src="[https://skillicons.dev/icons?i=figma&theme=dark](https://skillicons.dev/icons?i=figma\&theme=dark)"/>
 
-<br/><br/>
+`HeroUI v3` · `Framer Motion` · `Tailwind CSS`
 
-**Backend & Database**
-<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&theme=dark"/>
+\<br/>\<br/>
 
-<br/><br/>
+### Backend Development
 
-**Tools & Platforms**
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,bash,vercel,figma&theme=dark"/>
+\<img src="[https://skillicons.dev/icons?i=nodejs,express&theme=dark](https://skillicons.dev/icons?i=nodejs,express\&theme=dark)"/>
 
-</div>
+\<br/>\<br/>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+### Database & Caching
 
-<!-- ========================= GITHUB STATS ========================= -->
-## 📊 GitHub Analytics
+\<img src="[https://skillicons.dev/icons?i=mongodb,postgres,redis&theme=dark](https://skillicons.dev/icons?i=mongodb,postgres,redis\&theme=dark)"/>
 
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=badsha-11&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github&include_all_commits=true"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=badsha-11&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+\<br/>\<br/>
 
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=badsha-11&theme=tokyonight&hide_border=true"/>
-</p>
+### Development Tools & Platforms
 
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=badsha-11&theme=tokyonight&no-frame=true&row=1&column=7"/>
-</p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,npm,bash,vercel,docker&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman,npm,bash,vercel,docker\&theme=dark)"/>
 
-> 
+\</div>
 
-</details>
+\<br/>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+\<!-- ==================== CURRENT FOCUS ==================== -->
 
-<!-- ========================= PROJECTS ========================= -->
+## 🎯 Current Focus
+
+\<div align="center">
+
+| Area           | Focus                                 |
+| :------------- | :------------------------------------ |
+| ⚛️ Frontend    | Advanced Next.js & React Architecture |
+| 🔷 Language    | TypeScript                            |
+| ⚙️ Backend     | Node.js, Express & API Architecture   |
+| 🗄️ Database   | PostgreSQL, MongoDB & Redis           |
+| 🎨 UI/UX       | HeroUI, Tailwind CSS & Framer Motion  |
+| 🚀 Engineering | Scalable Applications & System Design |
+
+\</div>
+
+\<br/>
+
+\<!-- ==================== PROJECTS ==================== -->
+
 ## 🚀 Featured Projects
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+\<div align="center">
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
 ### 🛒 E-Commerce Platform
-**Stack:** MERN Stack
-Cart, checkout flow, admin dashboard, and product management built end-to-end.
 
-`React` `Node.js` `Express` `MongoDB`
+Modern full-stack shopping experience with product management, authentication and admin dashboard.
 
-</td>
-<td width="50%" valign="top">
+**Technologies**
 
-### 💬 Real-Time Chat App
-**Stack:** Socket.io + MERN
-Live messaging, chat rooms, and online-presence indicators.
+`Next.js` `TypeScript` `Node.js` `MongoDB`
 
-`Socket.io` `React` `Node.js` `MongoDB`
+\</td>
+\<td width="50%" valign="top">
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### 💬 Real-Time Chat Application
 
-### 🎬 Movie App
-**Stack:** Next.js
-Movie search, favorites list, and third-party movie API integration.
+Real-time messaging application with instant communication and online presence.
 
-`Next.js` `Tailwind CSS` `API Integration`
+**Technologies**
 
-</td>
-<td width="50%" valign="top">
+`React` `Node.js` `Socket.io` `MongoDB`
 
-### 📋 Task Management
-**Stack:** React + Node
-Kanban-style board, full CRUD, and authentication.
+\</td>
+\</tr>
 
-`React` `Node.js` `Express` `JWT Auth`
+\<tr>
+\<td width="50%" valign="top">
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### 🎬 Movie Discovery Platform
+
+Modern movie discovery experience with search, favorites and external API integration.
+
+**Technologies**
+
+`Next.js` `TypeScript` `Tailwind CSS`
+
+\</td>
+\<td width="50%" valign="top">
 
 ### 📊 Admin Dashboard
-**Stack:** MERN
-Analytics, charts, and role-based access control.
 
-`React` `Chart.js` `Node.js` `MongoDB`
+Interactive dashboard with analytics, data visualization and role-based access.
 
-</td>
-<td width="50%" valign="top" align="center">
+**Technologies**
 
-<br/>
+`Next.js` `TypeScript` `PostgreSQL` `Redis`
 
-**🔗 আরও প্রজেক্ট দেখুন**
+\</td>
+\</tr>
+\</table>
 
-<a href="https://github.com/badsha-11?tab=repositories">
-<img src="https://img.shields.io/badge/View_All_Repos-2563eb?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+\<br/>
 
-</td>
-</tr>
-</table>
+\<a href="[https://github.com/badsha-11?tab=repositories](https://github.com/badsha-11?tab=repositories)">
+\<img src="[https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-7C3AED?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-7C3AED?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+\</div>
 
-<!-- ========================= VISITORS ========================= -->
-<div align="center">
+\<br/>
 
-### 👀 Profile Visitors
+\<!-- ==================== GITHUB ANALYTICS ==================== -->
 
-<img src="https://profile-counter.glitch.me/badsha-11/count.svg"/>
+## 📊 GitHub Analytics
 
-</div>
+\<div align="center">
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=badsha-11&show_icons=true&theme=tokyonight&hide_border=true&bg_color=09090f&title_color=a78bfa&icon_color=8b5cf6&text_color=c4b5fd&rank_icon=github](https://github-readme-stats.vercel.app/api?username=badsha-11\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=09090f\&title_color=a78bfa\&icon_color=8b5cf6\&text_color=c4b5fd\&rank_icon=github)"/>
 
-<!-- ========================= CONNECT ========================= -->
-## 🌐 Connect With Me
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=badsha-11&layout=compact&theme=tokyonight&hide_border=true&bg_color=09090f&title_color=a78bfa&text_color=c4b5fd](https://github-readme-stats.vercel.app/api/top-langs/?username=badsha-11\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=09090f\&title_color=a78bfa\&text_color=c4b5fd)"/>
 
-<div align="center">
+\<br/>\<br/>
 
-<a href="https://github.com/badsha-11">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://linkedin.com/in/isran-khan">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://me-blush-five.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-38bdf8?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+\<img width="75%" src="[https://streak-stats.demolab.com?user=badsha-11&theme=tokyonight&hide_border=true&background=09090f&ring=8b5cf6&fire=a78bfa&currStreakLabel=a78bfa](https://streak-stats.demolab.com?user=badsha-11\&theme=tokyonight\&hide_border=true\&background=09090f\&ring=8b5cf6\&fire=a78bfa\&currStreakLabel=a78bfa)"/>
 
-</div>
+\<br/>\<br/>
 
-<br/>
+\<img width="95%" src="[https://github-profile-trophy.vercel.app/?username=badsha-11&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=7](https://github-profile-trophy.vercel.app/?username=badsha-11\&theme=discord\&no-frame=true\&no-bg=true\&margin-w=8\&column=7)"/>
 
-<div align="center">
+\</div>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=%E2%AD%90+Thanks+for+visiting+my+profile!;%F0%9F%92%99+Happy+Coding!" />
+\<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=150&color=0:0f172a,50:2563eb,100:38bdf8&animation=fadeIn"/>
+\<!-- ==================== CONTRIBUTION GRAPH ==================== -->
 
-</div>
+## 📈 Contribution Activity
+
+\<div align="center">
+
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=badsha-11&bg_color=09090f&color=a78bfa&line=8b5cf6&point=c4b5fd&area=true&hide_border=true&custom_title=My%20Contribution%20Graph](https://github-readme-activity-graph.vercel.app/graph?username=badsha-11\&bg_color=09090f\&color=a78bfa\&line=8b5cf6\&point=c4b5fd\&area=true\&hide_border=true\&custom_title=My%20Contribution%20Graph)"/>
+
+\</div>
+
+\<br/>
+
+\<!-- ==================== CONNECT ==================== -->
+
+## 🌐 Let's Connect
+
+\<div align="center">
+
+\<a href="[https://github.com/badsha-11](https://github.com/badsha-11)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\<a href="[https://linkedin.com/in/isran-khan](https://linkedin.com/in/isran-khan)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+
+\<a href="[https://me-blush-five.vercel.app/](https://me-blush-five.vercel.app/)"> \<img src="[https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge\&logo=vercel\&logoColor=white)"/> \</a>
+
+\<br/>\<br/>
+
+\<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!;Let](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&weight=500\&size=18\&duration=3000\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=600\&lines=Thanks+for+visiting+my+profile!;Let)'s+build+something+amazing!;Keep+Learning.+Keep+Building.+%F0%9F%9A%80"/>
+
+\<br/>
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:09090f,50:4c1d95,100:8b5cf6](https://capsule-render.vercel.app/api?type=waving\&height=130\&section=footer\&color=0:09090f,50:4c1d95,100:8b5cf6)"/>
+
+\</div>
